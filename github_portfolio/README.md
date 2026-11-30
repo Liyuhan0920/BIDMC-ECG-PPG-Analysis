@@ -2,8 +2,6 @@
 
 **求职作品集｜Python 数据分析 · 生理信号处理 · 医学统计 · 产品性能评价**
 
-An exploratory analysis of ECG/PPG heart-rate estimation on the PhysioNet BIDMC dataset, connecting signal processing and medical agreement statistics with coverage-aware product decisions.
-
 ## 1. 项目背景与研究目标
 
 面向连续生理监测，探索 PPG 脉率与监护仪心率的一致性，评估信号处理、峰值检测和质量拒绝对误差与可用性的影响。监护仪 HR 是比较基准，不是专家标注真值；本项目不是医疗器械验证。
