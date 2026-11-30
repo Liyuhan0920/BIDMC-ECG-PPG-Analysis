@@ -1,0 +1,22 @@
+{
+  "fs": 125,
+  "window_s": 60,
+  "windows_per_record": 8,
+  "seed": 42,
+  "sqi_threshold": 0.7,
+  "min_ref_seconds": 48,
+  "rate_range": [
+    30,
+    220
+  ],
+  "interpolate_max_gap_s": 0.2,
+  "ecg_band": [
+    0.5,
+    40
+  ],
+  "ppg_band": [
+    0.5,
+    8
+  ],
+  "butter_order": 4
+}

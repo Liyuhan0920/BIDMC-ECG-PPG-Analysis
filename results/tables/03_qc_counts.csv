@@ -1,0 +1,4 @@
+split,ppg_status,e2_status,windows
+dev,ok,accepted,316
+dev,ok,low_sqi,4
+test,ok,accepted,104
